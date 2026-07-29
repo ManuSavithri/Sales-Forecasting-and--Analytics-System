@@ -1,0 +1,7 @@
+{
+    "model": "Prophet",
+    "store": 1,
+    "MAE": 63118.34,
+    "RMSE": 79028.16,
+    "MAPE": 4.03
+}
